@@ -1,0 +1,14 @@
+/.cache/
+/.example/
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Platforms/
+/Plugins/
+/Saved/
+/dev/.cache/
+/dev/FDev
+/dev/UE5
+/dev/compatible
+/dev/vendor

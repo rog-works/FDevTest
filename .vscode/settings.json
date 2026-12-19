@@ -1,0 +1,14 @@
+{
+	"files.exclude": {
+		"**/.git": true,
+		// プロジェクトルート配下の非表示フォルダ
+		"Binaries/": true,
+		"Build/": true,
+		"DerivedDataCache/": true,
+		"Platforms/": true,
+		// "Plugins": true,
+		"Saved/": true,
+	},
+	// UE用の設定
+	"FDev.ue_path": "${workspaceFolder}\\..\\..\\UE_5.8"
+}

@@ -1,0 +1,48 @@
+{
+	"files.exclude": {
+		"**/vendor/_yaml": true,
+		"**/vendor/attr*": true,
+		"**/vendor/bin*": true,
+		"**/vendor/jinja2*": true,
+		"**/vendor/jsonschema*": true,
+		"**/vendor/lark*": true,
+		"**/vendor/markupsafe": true,
+		"**/vendor/numpy*": true,
+		"**/vendor/MarkupSafe*": true,
+		"**/vendor/pyinstrument*": true,
+		"**/vendor/pyyaml*": true,
+		"**/vendor/referencing*": true,
+		"**/vendor/rpds*": true,
+		"**/vendor/tranp/.cache": true,
+		"**/vendor/tranp/.spec": true,
+		"**/vendor/tranp/.github": true,
+		"**/vendor/tranp/.vscode": true,
+		"**/vendor/tranp/docs": true,
+		"**/vendor/tranp/tranp/data": true,
+		"**/vendor/tranp/example": true,
+		"**/vendor/tranp/tests": true,
+		"**/vendor/tranp/vendor": true,
+		"**/vendor/tranp-*": true,
+		"**/vendor/yaml*": true,
+	},
+	"search.exclude": {
+		"vendor/**": true,
+		"**/.cache/**": true,
+	},
+	"[python]": {
+		"editor.formatOnSave": false,
+		"editor.codeActionsOnSave": {
+			"source.organizeImports.ruff": "explicit"
+		},
+		"editor.defaultFormatter": null,
+	},
+	"python.envFile": "${workspaceFolder}/.py-env",
+	"python.testing.unittestArgs": [
+		"-s", "./tests/unit",
+		"-t", ".",
+		"-p", "test_*.py",
+		"-v",
+	],
+	"python.testing.pytestEnabled": false,
+	"python.testing.unittestEnabled": true,
+}

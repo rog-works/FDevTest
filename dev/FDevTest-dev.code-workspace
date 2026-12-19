@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"name": "src: FDevTest/dev",
+			"path": ".",
+		},
+		{
+			"name": "dest: master",
+			"path": "../Content/master",
+		},
+	],
+	"settings": {
+		"files.associations": {
+			"*.json.data": "json"
+		},
+		"ruff.enable": true,
+		"ruff.lint.enable": false,
+	},
+}
