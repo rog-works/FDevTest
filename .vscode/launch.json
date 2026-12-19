@@ -4,18 +4,18 @@
 		{
 			"name": "Launch Editor (Development)",
 			"request": "launch",
-			"program": "${config:FDev.ue_path}\\Engine\\Binaries\\Win64\\UnrealEditor.exe",
+			"program": "${config:UE.path}\\Engine\\Binaries\\Win64\\UnrealEditor.exe",
 			"preLaunchTask": "Compile: Editor Dev",
 			"args": [
 				"${workspaceFolder}\\${workspaceFolderBasename}.uproject"
 			],
-			"cwd": "${config:FDev.ue_path}",
+			"cwd": "${config:UE.path}",
 			"stopAtEntry": false,
 			// "console": "externalTerminal",
 			"type": "cppvsdbg",
-			"visualizerFile": "${config:FDev.ue_path}\\Engine\\Extras\\VisualStudioDebugging\\Unreal.natvis",
+			"visualizerFile": "${config:UE.path}\\Engine\\Extras\\VisualStudioDebugging\\Unreal.natvis",
 			"sourceFileMap": {
-				"D:\\build\\++UE5\\Sync": "${config:FDev.ue_path}",
+				"D:\\build\\++UE5\\Sync": "${config:UE.path}",
 			},
 		},
 		{
@@ -24,13 +24,13 @@
 			"program": "${workspaceFolder}\\Binaries\\Win64\\UnrealGame.exe",
 			"preLaunchTask": "Compile: Game Dev",
 			"args": [],
-			"cwd": "${config:FDev.ue_path}",
+			"cwd": "${config:UE.path}",
 			"stopAtEntry": false,
 			// "console": "externalTerminal",
 			"type": "cppvsdbg",
-			"visualizerFile": "${config:FDev.ue_path}\\Engine\\Extras\\VisualStudioDebugging\\Unreal.natvis",
+			"visualizerFile": "${config:UE.path}\\Engine\\Extras\\VisualStudioDebugging\\Unreal.natvis",
 			"sourceFileMap": {
-				"D:\\build\\++UE5\\Sync": "${config:FDev.ue_path}",
+				"D:\\build\\++UE5\\Sync": "${config:UE.path}",
 			},
 		},
 	]

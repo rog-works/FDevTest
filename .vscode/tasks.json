@@ -34,7 +34,7 @@
 			"command": "C:/Windows/System32/cmd.exe",
 			"args": [
 				"//c",
-				"'${config:FDev.ue_path}\\Engine\\Build\\BatchFiles\\Build.bat'",
+				"'${config:UE.path}\\Engine\\Build\\BatchFiles\\Build.bat'",
 				"${workspaceFolderBasename}Editor",
 				"Win64",
 				"Development",
@@ -45,7 +45,7 @@
 			"problemMatcher": "$msCompile",
 			"type": "shell",
 			"options": {
-				"cwd": "${config:FDev.ue_path}"
+				"cwd": "${config:UE.path}"
 			},
 		},
 		{
@@ -54,7 +54,7 @@
 			"command": "C:/Windows/System32/cmd.exe",
 			"args": [
 				"//c",
-				"'${config:FDev.ue_path}\\Engine\\Build\\BatchFiles\\Build.bat'",
+				"'${config:UE.path}\\Engine\\Build\\BatchFiles\\Build.bat'",
 				"${workspaceFolderBasename}Editor",
 				"Win64",
 				"Development",
@@ -65,7 +65,7 @@
 			"problemMatcher": "$msCompile",
 			"type": "shell",
 			"options": {
-				"cwd": "${config:FDev.ue_path}"
+				"cwd": "${config:UE.path}"
 			},
 		},
 		{
@@ -74,7 +74,7 @@
 			"command": "C:/Windows/System32/cmd.exe",
 			"args": [
 				"//c",
-				"'${config:FDev.ue_path}\\Engine\\Build\\BatchFiles\\Build.bat'",
+				"'${config:UE.path}\\Engine\\Build\\BatchFiles\\Build.bat'",
 				"${workspaceFolderBasename}",
 				"Win64",
 				"Development",
@@ -84,7 +84,7 @@
 			"problemMatcher": "$msCompile",
 			"type": "shell",
 			"options": {
-				"cwd": "${config:FDev.ue_path}"
+				"cwd": "${config:UE.path}"
 			},
 		},
 		{
@@ -93,7 +93,7 @@
 			"command": "C:/Windows/System32/cmd.exe",
 			"args": [
 				"//c",
-				"'${config:FDev.ue_path}\\Engine\\Binaries\\Win64\\UnrealEditor-Cmd.exe'",
+				"'${config:UE.path}\\Engine\\Binaries\\Win64\\UnrealEditor-Cmd.exe'",
 				"'${workspaceFolder}\\${workspaceFolderBasename}.uproject'",
 				"-run=FDevAssetMakerCommandlet",
 				"-Maker=\"mfs, mis\"",
@@ -101,7 +101,7 @@
 			"problemMatcher": "$msCompile",
 			"type": "shell",
 			"options": {
-				"cwd": "${config:FDev.ue_path}"
+				"cwd": "${config:UE.path}"
 			},
 		},
 		{
