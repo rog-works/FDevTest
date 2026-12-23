@@ -1,4 +1,4 @@
-// @tranp.meta: {"version":"0.9.25","module":{"hash":"87d999a9a8060ddd948fb4482cd100d2","path":"App.Main.Example.Reflection.ExampleReflectionInvokeStatic"},"transpiler":{"version":"0.9.12","module":"tranp.app.implements.cpp.transpiler.py2cpp.Py2Cpp"}}
+// @tranp.meta: {"version":"0.9.26","module":{"hash":"87d999a9a8060ddd948fb4482cd100d2","path":"App.Main.Example.Reflection.ExampleReflectionInvokeStatic"},"transpiler":{"version":"0.9.12","module":"tranp.app.implements.cpp.transpiler.py2cpp.Py2Cpp"}}
 #pragma once
 #include "UObject/ObjectMacros.h"
 #include "Kismet/BlueprintFunctionLibrary.h"

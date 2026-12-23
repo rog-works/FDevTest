@@ -1,4 +1,4 @@
-// @tranp.meta: {"version":"0.9.25","module":{"hash":"ce10f40e4b30aa78a9ddc2316290f896","path":"App.Main.Example.Reflection.ExampleReflectionEntity"},"transpiler":{"version":"0.9.12","module":"tranp.app.implements.cpp.transpiler.py2cpp.Py2Cpp"}}
+// @tranp.meta: {"version":"0.9.26","module":{"hash":"ce10f40e4b30aa78a9ddc2316290f896","path":"App.Main.Example.Reflection.ExampleReflectionEntity"},"transpiler":{"version":"0.9.12","module":"tranp.app.implements.cpp.transpiler.py2cpp.Py2Cpp"}}
 #pragma once
 #include "FDev/Main/Core/Lang/Json/Json.h"
 #include "FDev/Main/Core/Reflection/Reflection/Reflections.h"
