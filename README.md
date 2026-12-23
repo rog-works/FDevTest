@@ -80,6 +80,11 @@ $ bin/cache.sh -d
 
 # アセット生成
 
+```bash
+# マスターデータをコピー
+$ cp -r Plugins/FDev/Content/master/app Content/master
+```
+
 * VSCode上で「Shift + Ctrl + B」
 * 表示されたメニューから「Make Asset」を選択
 * 完了すると「Build success!」という通知が表示
